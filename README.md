@@ -1,4 +1,4 @@
-# Mergen – Görüntü İşleme (PT model)
+# Mergen – Görüntü İşleme 
 
 TEKNOFEST İnsansız Su Altı Sistemleri (İleri) – Mergen takımı.
 Hat (çizgi) takibi ve anomali (şekil) tespiti.
