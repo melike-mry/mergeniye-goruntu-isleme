@@ -8,7 +8,7 @@ __pycache__/
 sonuclar/
 ornek_kontrol_mesajlari.jsonl
 
-# Test videosu (27 MB) - depoya konmaz, ekip içinde ayrıca paylaşılır
-video.mp4
+# Diğer videolar depoya konmaz; yalnızca test videosu (video.mp4, 27 MB) eklenir
 *.mp4
 *.mov
+!video.mp4

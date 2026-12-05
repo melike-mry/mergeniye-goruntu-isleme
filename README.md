@@ -30,7 +30,8 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Test videosu (`video.mp4`) depoda yoktur; klasöre ayrıca konmalıdır.
+Test videosu `video.mp4` (144x256, 30 fps, yaklaşık 14,5 dakika) depodadır.
+Etiketler (`basari_olcumu/etiketler.csv`) bu videoya göre hazırlanmıştır.
 
 ## Kullanım
 
