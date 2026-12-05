@@ -1,0 +1,46 @@
+no,baslangic_s,bitis_s,sistem,sistem_sinifi,gercek_mi,gercek_sinif,ayni_nesne_no,not
+1,0.0,4.5,ONAYLAMADI,anomali_yonca,evet,anomali_kare,2,Claude videodan baktı: kamera #2'deki kareye yaklaşıyor; aynı kare
+2,4.7,45.9,OLAY_VERDI,anomali_kare,evet,anomali_kare,,
+3,45.9,48.0,OLAY_VERDI,anomali_yildiz,evet,anomali_yildiz,,
+4,47.8,51.5,OLAY_VERDI,anomali_altigen,evet,anomali_kare,2,"Resimde altıgen değil, döndürülmüş kare var; #2'deki kare ile aynı olabilir - kontrol et"
+5,52.8,54.3,ONAYLAMADI,anomali_kare,evet,anomali_kare,6,Claude videodan baktı: sol kenarda yarım görünen sarı nesne; büyük ihtimalle #6'daki kare
+6,56.5,64.5,OLAY_VERDI,anomali_kare,evet,anomali_kare,,
+7,64.7,98.6,OLAY_VERDI,anomali_yildiz,evet,anomali_yildiz,,
+8,100.5,124.4,OLAY_VERDI,anomali_ucgen,evet,anomali_ucgen,,
+9,125.7,151.1,OLAY_VERDI,anomali_elips,evet,anomali_elips,,elips mi daire mi emin değilim
+10,153.6,197.4,OLAY_VERDI,anomali_altigen,evet,anomali_altigen,,
+11,200.5,245.4,OLAY_VERDI,anomali_dikdortgen,evet,anomali_dikdortgen,,
+12,246.8,276.5,OLAY_VERDI,anomali_elips,evet,anomali_elips,,elips mi daire mi emin değilim
+13,277.9,326.3,OLAY_VERDI,anomali_yonca,evet,anomali_yonca,,
+14,328.5,371.6,OLAY_VERDI,anomali_trombus,evet,anomali_trombus,,
+15,371.3,371.7,ONAYLAMADI,anomali_ucgen,evet,anomali_trombus,14,Claude videodan baktı: alt kenardan çıkan #14'teki eşkenar dörtgen (trombüs)
+16,375.4,381.5,OLAY_VERDI,anomali_yonca,evet,anomali_yonca,,rengi yeşil ama şekli yonca
+17,385.0,392.7,OLAY_VERDI,anomali_daire,evet,anomali_daire,,
+18,393.6,401.3,OLAY_VERDI,anomali_dikdortgen,evet,anomali_dikdortgen,,
+19,404.0,411.7,OLAY_VERDI,anomali_altigen,evet,anomali_altigen,,
+20,416.2,417.7,ONAYLAMADI,anomali_elips,evet,anomali_elips,,"Claude videodan baktı: 1,5 sn görünen yuvarlak/oval ayrı bir nesne; sistem kaçırmış. Elips mi daire mi kesin değil"
+21,433.9,438.1,OLAY_VERDI,anomali_kare,evet,anomali_kare,,
+22,438.1,479.2,OLAY_VERDI,anomali_kare,evet,anomali_kare,21,"#21 bitince başlıyor, aynı kare olabilir - kontrol et"
+23,474.8,514.2,OLAY_VERDI,anomali_yildiz,evet,anomali_yildiz,,
+24,496.8,497.1,ONAYLAMADI,anomali_kare,evet,anomali_kare,25,"Claude videodan baktı: üst kenarda çok az görünen sarı parça; ileride gelen #25 olduğu tahmin edildi, belirsiz"
+25,509.4,539.0,OLAY_VERDI,anomali_ucgen,evet,anomali_ucgen,,
+26,519.1,520.9,ONAYLAMADI,anomali_elips,evet,anomali_elips,27,Claude videodan baktı: üstten geçen yuvarlak nesne; büyük ihtimalle #27'deki elips
+27,539.1,578.6,OLAY_VERDI,anomali_elips,evet,anomali_elips,,
+28,578.2,632.1,OLAY_VERDI,anomali_altigen,evet,anomali_altigen,,
+29,579.2,580.4,ONAYLAMADI,anomali_elips,evet,anomali_elips,27,Claude videodan baktı: alt kenardan çıkan #27'deki elips
+30,631.4,658.2,OLAY_VERDI,anomali_dikdortgen,evet,anomali_dikdortgen,,
+31,658.9,690.8,OLAY_VERDI,anomali_elips,evet,anomali_elips,,
+32,664.0,664.2,ONAYLAMADI,anomali_altigen,evet,anomali_dikdortgen,30,Claude videodan baktı: alt kenardaki yarım dörtgen; büyük ihtimalle #30'daki dikdörtgen
+33,685.3,686.1,ONAYLAMADI,anomali_kare,evet,anomali_dikdortgen,30,Claude videodan baktı: sağ alttaki yarım dörtgen; büyük ihtimalle #30'daki dikdörtgen
+34,692.6,726.9,OLAY_VERDI,anomali_yonca,evet,anomali_yonca,,
+35,727.7,728.2,ONAYLAMADI,anomali_elips,evet,anomali_yonca,34,Claude videodan baktı: alt kenardan çıkan #34'teki yonca
+36,728.0,772.7,OLAY_VERDI,anomali_trombus,evet,anomali_trombus,,
+37,773.4,787.8,OLAY_VERDI,anomali_ucgen,evet,anomali_trombus,36,"Claude videodan baktı: şekil eşkenar dörtgen (trombüs), üçgen değil; #36'daki ile aynı nesne"
+38,787.1,801.1,OLAY_VERDI,anomali_yonca,evet,anomali_yonca,,
+39,801.1,815.1,OLAY_VERDI,anomali_elips,evet,anomali_elips,,
+40,808.4,820.5,OLAY_VERDI,anomali_dikdortgen,evet,anomali_dikdortgen,,
+41,820.0,831.0,OLAY_VERDI,anomali_altigen,evet,anomali_altigen,,
+42,830.3,841.4,OLAY_VERDI,anomali_elips,evet,anomali_elips,,
+43,841.3,850.2,OLAY_VERDI,anomali_ucgen,evet,anomali_ucgen,,
+44,847.0,860.2,OLAY_VERDI,anomali_yildiz,evet,anomali_yildiz,,
+45,855.8,862.6,OLAY_VERDI,anomali_kare,evet,anomali_kare,,

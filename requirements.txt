@@ -1,0 +1,10 @@
+# Mac'teki .venv'de kullanılan sürümler (5 Aralık 2026)
+ultralytics==8.4.220
+opencv-python==5.1.0.95
+numpy==2.5.5
+torch==2.15.0
+torchvision==0.29.2
+pymavlink==2.4.50
+pyserial==3.5
+# basari_olcumu/hazirla.py için (yalnızca yeni etiket taslağı hazırlarken gerekir):
+# pandas

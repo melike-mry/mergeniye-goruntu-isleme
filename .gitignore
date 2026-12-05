@@ -1,0 +1,14 @@
+# Python ortamı ve geçici dosyalar
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Çalıştırma çıktıları (her çalıştırmada yeniden oluşur, büyük videolar içerir)
+sonuclar/
+ornek_kontrol_mesajlari.jsonl
+
+# Test videosu (27 MB) - depoya konmaz, ekip içinde ayrıca paylaşılır
+video.mp4
+*.mp4
+*.mov
